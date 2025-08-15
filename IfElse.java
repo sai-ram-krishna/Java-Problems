@@ -1,0 +1,20 @@
+import java.util.*;
+class IfElse {
+    
+    public static void main (String args[])
+    {
+      Scanner sc=new Scanner(System.in);
+      int age=sc.nextInt();
+      if(age>=18)
+      {
+        System.out.println("Eligible to Vote");
+      }
+      if(age>13 && age<=18)
+      {
+        System.out.println("Teenager");
+      }
+      else{
+        System.out.println("Not Eligible to Vote");
+      }
+    }
+}
